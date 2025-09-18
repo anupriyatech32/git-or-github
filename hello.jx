@@ -1,0 +1,18 @@
+
+
+
+
+   var x = 90;
+      {let x =94;    
+      console.log(x);
+    {
+        console.log(x);
+        let x = 91;
+        console.log(x);
+
+
+    }
+    console.log(x);
+    
+   }
+   console.log(x);
